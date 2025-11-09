@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deutsch Fuchs NEW</title>
+  <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+  <header>
+    <h1>Deutsch Fuchs NEW</h1>
+    <p>Учите немецкий: A1 → B2, миллионы заданий на лету</p>
+  </header>
+
+  <main>
+    <section id="courseSelect">
+      <button class="course-btn" data-level="A1">Курс A1</button>
+      <button class="course-btn" data-level="A2">Курс A2</button>
+      <button class="course-btn" data-level="B1">Курс B1</button>
+      <button class="course-btn" data-level="B2">Курс B2</button>
+    </section>
+
+    <section id="exercise" class="hidden">
+      <h2 id="taskTitle"></h2>
+      <p id="taskText"></p>
+      <input type="text" id="userAnswer" placeholder="Ваш ответ...">
+      <button id="checkBtn">Проверить</button>
+      <p id="feedback"></p>
+      <p id="difficulty"></p>
+      <progress id="progressBar" value="0"></progress>
+      <div id="controls">
+        <button id="prevBtn">Назад</button>
+        <button id="nextBtn">Следующее</button>
+        <button id="finishBtn" class="hidden">Завершить курс</button>
+      </div>
+    </section>
+
+    <section id="finish" class="hidden">
+      <h2>Курс завершён!</h2>
+      <p id="finishText"></p>
+      <button id="backBtn">Назад к курсам</button>
+    </section>
+  </main>
+
+  <script src="./scripts/main.js"></script>
+</body>
+</html>
+
+
+
